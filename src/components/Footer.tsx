@@ -1,3 +1,5 @@
+import CurrentYear from "./CurrentYear";
+
 const Footer = () => (
   <footer className="pt-20 pb-10 bg-background border-t border-border/30">
     <div className="container mx-auto px-5 md:px-16">
@@ -14,7 +16,7 @@ const Footer = () => (
       {/* Bottom row */}
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 border-t border-border/20 pt-8">
         <span className="label-caps text-muted-foreground">
-          © {new Date().getFullYear()} The Tap Room Gang
+          © <CurrentYear /> The Tap Room Gang
         </span>
         <a
           href="mailto:thetaproomgang@gmail.com"
